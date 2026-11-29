@@ -298,6 +298,54 @@ body {
     line-height: 1.5; 
 }
 
+/* --- EXPERIENCE --- */
+.experience-list {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.experience-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    padding: 35px 40px;
+}
+
+.experience-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.experience-date {
+    color: var(--text-sec);
+    font-size: 0.85rem;
+}
+
+.experience-card h3 {
+    margin: 6px 0 2px;
+    font-size: 1.35rem;
+}
+
+.experience-company {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.experience-location {
+    color: var(--text-sec);
+    margin: 18px 0 12px;
+}
+
+.experience-card ul {
+    margin-left: 20px;
+    color: var(--text-sec);
+}
+
+.experience-card li {
+    margin: 8px 0;
+}
+
 /* --- PROJECTS --- */
 .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
 .project-card {
@@ -420,6 +468,8 @@ footer p { color: var(--text-sec); font-size: 0.9rem; }
     .nav-links.active { right: 0; }
     .nav-links li { margin: 25px 0; }
     .hero-container { flex-direction: column-reverse; text-align: center; gap: 40px; }
+    .experience-card { padding: 28px 24px; }
+    .experience-heading { flex-direction: column; }
     .hero-text h1 { font-size: 2.2rem; }
     .img-wrapper img { width: 280px; height: 280px; }
     .cta-buttons { justify-content: center; flex-wrap: wrap; }
